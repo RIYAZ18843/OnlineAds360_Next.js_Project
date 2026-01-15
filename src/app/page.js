@@ -23,30 +23,30 @@ import ManageGrow from "@/components/ManageGrow";
 import Footer from "@/components/Footer";
 
 export default function Home() {
-  return (
-    <main className="min-h-screen bg-white font-sans overflow-x-hidden pt-[72px] md:pt-[112px]">
-      <Navbar />
-      <Hero />
-      <PlatformShowcase />
-      <TrustedBy />
-      <MarketingTeam />
-      <ToolsSuite />
-      <WebsiteBuilder />
-      <EcommerceFeature />
-      <PaymentsFeature />
-      <CRMFeature />
-      <FormsFeature />
-      <EmailMarketingFeature />
-      <ListingsFeature />
-      <ReputationFeature />
-      <SocialMediaFeature />
-      <ContentFeature />
-      <AdsFeature />
-      <IntelligenceFeature />
-      <AiDiscovery />
-      <IndustryShowcase />
-      <ManageGrow />
-      <Footer />
-    </main>
-  );
+    return (
+        <main className="min-h-screen bg-white font-sans overflow-x-hidden pt-[72px] md:pt-[112px]">
+            <Navbar />
+            <Hero />
+            <PlatformShowcase />
+            <TrustedBy />
+            <MarketingTeam />
+            <ToolsSuite />
+            <WebsiteBuilder />
+            <EcommerceFeature />
+            <PaymentsFeature />
+            <CRMFeature />
+            <FormsFeature />
+            <EmailMarketingFeature />
+            <ListingsFeature />
+            <ReputationFeature />
+            <SocialMediaFeature />
+            <ContentFeature />
+            <AdsFeature />
+            <IntelligenceFeature />
+            <AiDiscovery />
+            <IndustryShowcase />
+            <ManageGrow />
+            <Footer />
+        </main>
+    );
 }
